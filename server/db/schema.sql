@@ -1,10 +1,5 @@
--- ============================================================
--- Food Donation Platform — Database Schema
--- Run this once against your Supabase PostgreSQL instance
--- ============================================================
 
--- Enable PostGIS extension for geospatial queries (optional but nice)
--- CREATE EXTENSION IF NOT EXISTS postgis;
+-- Food Donation Platform — Database Schema
 
 -- -------------------------
 -- USERS
